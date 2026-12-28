@@ -1,0 +1,13 @@
+.ng-touched.ng-invalid,
+.ng-dirty.ng-invalid{
+    border-color: red;
+}
+
+.mat-radio-button ~ .mat-radio-button {
+  margin-left: 10px;
+}
+
+
+element.style {
+    padding: 0;
+}
